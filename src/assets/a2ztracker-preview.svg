@@ -5,12 +5,12 @@
       <stop offset="1" stop-color="#101B2D"/>
     </linearGradient>
     <linearGradient id="accent" x1="235" y1="290" x2="1200" y2="830" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#39D98A"/>
-      <stop offset="1" stop-color="#11B981"/>
+      <stop stop-color="#FF5A5F"/>
+      <stop offset="1" stop-color="#DC2626"/>
     </linearGradient>
   </defs>
   <rect width="1440" height="900" rx="32" fill="url(#bg)"/>
-  <circle cx="1190" cy="130" r="260" fill="#14B87A" fill-opacity=".09"/>
+  <circle cx="1190" cy="130" r="260" fill="#EF4444" fill-opacity=".10"/>
   <rect x="48" y="44" width="1344" height="812" rx="24" fill="#111B2B" stroke="#26364B" stroke-width="2"/>
   <path d="M48 120h1344" stroke="#26364B" stroke-width="2"/>
   <rect x="80" y="70" width="38" height="38" rx="11" fill="url(#accent)"/>
@@ -19,7 +19,7 @@
   <text x="1080" y="96" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="17">DSA PREP</text>
   <rect x="1197" y="65" width="160" height="46" rx="23" fill="#1B293B" stroke="#30435A"/>
   <text x="1228" y="94" fill="#E4EAF2" font-family="Arial,sans-serif" font-size="16">Learning roadmap</text>
-  <text x="92" y="184" fill="#49D995" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">YOUR DSA PREPARATION</text>
+  <text x="92" y="184" fill="#FF6B70" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">YOUR DSA PREPARATION</text>
   <text x="92" y="244" fill="#F7FAFC" font-family="Arial,sans-serif" font-size="38" font-weight="700">Your path through the</text>
   <text x="92" y="291" fill="#F7FAFC" font-family="Arial,sans-serif" font-size="38" font-weight="700">A2Z coding sheet</text>
   <text x="92" y="333" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="18">Build consistency, one problem at a time.</text>
@@ -34,15 +34,15 @@
   <text x="556" y="245" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="15">Pick up where you left off</text>
   <g font-family="Arial,sans-serif">
     <rect x="556" y="278" width="750" height="92" rx="14" fill="#1B2A40"/>
-    <circle cx="593" cy="324" r="17" fill="#183D35"/><path d="m585 324 6 6 11-13" stroke="#4BE09A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="593" cy="324" r="17" fill="#4B2028"/><path d="m585 324 6 6 11-13" stroke="#FF7075" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="628" y="319" fill="#F4F7FB" font-size="18" font-weight="700">Arrays</text>
     <text x="628" y="345" fill="#91A1B6" font-size="14">Practice core array patterns</text>
-    <text x="1215" y="330" fill="#49D995" font-size="14" font-weight="700">OPEN</text>
+    <text x="1215" y="330" fill="#FF6B70" font-size="14" font-weight="700">OPEN</text>
     <rect x="556" y="390" width="750" height="92" rx="14" fill="#1B2A40"/>
-    <circle cx="593" cy="436" r="17" fill="#183D35"/><path d="m585 436 6 6 11-13" stroke="#4BE09A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="593" cy="436" r="17" fill="#4B2028"/><path d="m585 436 6 6 11-13" stroke="#FF7075" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="628" y="431" fill="#F4F7FB" font-size="18" font-weight="700">Binary Search</text>
     <text x="628" y="457" fill="#91A1B6" font-size="14">Explore efficient search techniques</text>
-    <text x="1215" y="442" fill="#49D995" font-size="14" font-weight="700">OPEN</text>
+    <text x="1215" y="442" fill="#FF6B70" font-size="14" font-weight="700">OPEN</text>
     <rect x="556" y="502" width="750" height="92" rx="14" fill="#1B2A40"/>
     <circle cx="593" cy="548" r="17" fill="#29364A"/><path d="M593 539v10l7 5" stroke="#A8B5C7" stroke-width="2.5" stroke-linecap="round"/>
     <text x="628" y="543" fill="#F4F7FB" font-size="18" font-weight="700">Trees</text>
