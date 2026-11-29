@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#101B2D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="235" y1="290" x2="1200" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39D98A"/>
+      <stop offset="1" stop-color="#11B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" rx="32" fill="url(#bg)"/>
+  <circle cx="1190" cy="130" r="260" fill="#14B87A" fill-opacity=".09"/>
+  <rect x="48" y="44" width="1344" height="812" rx="24" fill="#111B2B" stroke="#26364B" stroke-width="2"/>
+  <path d="M48 120h1344" stroke="#26364B" stroke-width="2"/>
+  <rect x="80" y="70" width="38" height="38" rx="11" fill="url(#accent)"/>
+  <path d="m91 89 7 7 14-16" stroke="#07130E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="132" y="98" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="24" font-weight="700">A2Z Tracker</text>
+  <text x="1080" y="96" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="17">DSA PREP</text>
+  <rect x="1197" y="65" width="160" height="46" rx="23" fill="#1B293B" stroke="#30435A"/>
+  <text x="1228" y="94" fill="#E4EAF2" font-family="Arial,sans-serif" font-size="16">Learning roadmap</text>
+  <text x="92" y="184" fill="#49D995" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">YOUR DSA PREPARATION</text>
+  <text x="92" y="244" fill="#F7FAFC" font-family="Arial,sans-serif" font-size="38" font-weight="700">Your path through the</text>
+  <text x="92" y="291" fill="#F7FAFC" font-family="Arial,sans-serif" font-size="38" font-weight="700">A2Z coding sheet</text>
+  <text x="92" y="333" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="18">Build consistency, one problem at a time.</text>
+  <rect x="92" y="377" width="390" height="182" rx="18" fill="#172438" stroke="#2B3C52"/>
+  <text x="120" y="421" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">YOUR ROADMAP</text>
+  <text x="120" y="466" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="23" font-weight="700">DSA problem tracker</text>
+  <text x="120" y="505" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="16">Follow topics and keep your progress organized.</text>
+  <rect x="120" y="526" width="334" height="8" rx="4" fill="#293A50"/>
+  <rect x="120" y="526" width="156" height="8" rx="4" fill="url(#accent)"/>
+  <rect x="518" y="166" width="826" height="644" rx="20" fill="#152237" stroke="#2B3C52"/>
+  <text x="556" y="214" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="23" font-weight="700">A2Z Sheet topics</text>
+  <text x="556" y="245" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="15">Pick up where you left off</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="556" y="278" width="750" height="92" rx="14" fill="#1B2A40"/>
+    <circle cx="593" cy="324" r="17" fill="#183D35"/><path d="m585 324 6 6 11-13" stroke="#4BE09A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="628" y="319" fill="#F4F7FB" font-size="18" font-weight="700">Arrays</text>
+    <text x="628" y="345" fill="#91A1B6" font-size="14">Practice core array patterns</text>
+    <text x="1215" y="330" fill="#49D995" font-size="14" font-weight="700">OPEN</text>
+    <rect x="556" y="390" width="750" height="92" rx="14" fill="#1B2A40"/>
+    <circle cx="593" cy="436" r="17" fill="#183D35"/><path d="m585 436 6 6 11-13" stroke="#4BE09A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="628" y="431" fill="#F4F7FB" font-size="18" font-weight="700">Binary Search</text>
+    <text x="628" y="457" fill="#91A1B6" font-size="14">Explore efficient search techniques</text>
+    <text x="1215" y="442" fill="#49D995" font-size="14" font-weight="700">OPEN</text>
+    <rect x="556" y="502" width="750" height="92" rx="14" fill="#1B2A40"/>
+    <circle cx="593" cy="548" r="17" fill="#29364A"/><path d="M593 539v10l7 5" stroke="#A8B5C7" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="628" y="543" fill="#F4F7FB" font-size="18" font-weight="700">Trees</text>
+    <text x="628" y="569" fill="#91A1B6" font-size="14">Work through traversals and structures</text>
+    <text x="1215" y="554" fill="#A8B5C7" font-size="14">CONTINUE</text>
+    <rect x="556" y="614" width="750" height="92" rx="14" fill="#1B2A40"/>
+    <circle cx="593" cy="660" r="17" fill="#29364A"/><path d="M593 651v10l7 5" stroke="#A8B5C7" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="628" y="655" fill="#F4F7FB" font-size="18" font-weight="700">Dynamic Programming</text>
+    <text x="628" y="681" fill="#91A1B6" font-size="14">Break down problems into smaller steps</text>
+    <text x="1215" y="666" fill="#A8B5C7" font-size="14">CONTINUE</text>
+  </g>
+  <rect x="92" y="604" width="390" height="164" rx="18" fill="#122031" stroke="#26374D"/>
+  <text x="120" y="646" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">STAY ON TRACK</text>
+  <text x="120" y="689" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="19" font-weight="700">Practice at your own pace</text>
+  <text x="120" y="724" fill="#A8B5C7" font-family="Arial,sans-serif" font-size="15">Keep moving through your DSA journey.</text>
+</svg>

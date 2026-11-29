@@ -4,6 +4,7 @@ import { useState } from "react";
 import influencerShot from "@/assets/influencer-marketing.png";
 import resumeShot from "@/assets/resume-builder.png";
 import learnhallShot from "@/assets/learnhall-preview.png";
+import a2zTrackerShot from "@/assets/a2ztracker-preview.svg";
 
 type Project = {
   title: string;
@@ -56,7 +57,7 @@ const projects: Project[] = [
   },
   {
     title: "LearnHall Study Platform",
-    desc: "Server down? Contact admin.",
+    desc: "A learning platform for practical skills, with focused courses, clear lessons, and learner progress.",
     long: "LearnHall brings a course catalogue, lessons, and enrollment tracking together in one study experience. Learners can explore courses, enroll, follow lesson content, and keep track of their progress.",
     href: "https://learnhall-study.vercel.app/",
     tags: ["Spring Boot", "Spring Security", "MySQL", "Vercel"],
@@ -69,6 +70,22 @@ const projects: Project[] = [
     n: "03",
     accent: "from-primary/30 via-accent/40 to-transparent",
     thumb: learnhallShot,
+  },
+  {
+    title: "A2Z Tracker",
+    desc: "Server down? Contact admin.",
+    long: "A2Z Tracker helps learners organize their DSA preparation and work through the A2Z coding sheet. If the tracker server is down, contact the admin.",
+    href: "https://a2ztracker.vercel.app/",
+    tags: ["DSA Prep", "A2Z Sheet", "Progress Tracking"],
+    stack: ["Vercel"],
+    highlights: [
+      "Organize DSA preparation around the A2Z sheet",
+      "Keep track of problem-solving progress",
+      "Return to your learning roadmap",
+    ],
+    n: "04",
+    accent: "from-primary/40 via-accent/30 to-transparent",
+    thumb: a2zTrackerShot,
   },
 ];
 
@@ -117,7 +134,7 @@ export function Projects() {
           className="mb-14 flex items-end justify-between flex-wrap gap-4"
         >
           <div>
-            <p className="font-mono text-xs text-primary mb-2">/ 03 — selected work</p>
+            <p className="font-mono text-xs text-primary mb-2">/ 04 — selected work</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight">
               Things I've built.
             </h2>
